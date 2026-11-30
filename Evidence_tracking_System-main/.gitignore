@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+uploads/
+storage/
+artifacts/
+cache/
+typechain-types/
+*.log
+work/

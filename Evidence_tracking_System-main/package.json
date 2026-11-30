@@ -1,0 +1,17 @@
+{
+  "name": "forensic-evidence-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "contracts"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=@evidence/api\" \"npm run dev --workspace=@evidence/web\"",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:integration": "node scratch/test-api-e2e.mjs",
+    "deploy:sepolia": "npm run deploy:sepolia --workspace=@evidence/contracts",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
